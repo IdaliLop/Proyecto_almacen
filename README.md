@@ -35,7 +35,6 @@ data/
   scen-random/warehouse-10-20-10-2-1-random-1.scen
 results/
 docs/
-  USO_IA_Y_PROMPTS.md
   PLAN_DE_PRUEBAS.md
   enlace_video.md
   propuesta.docx
@@ -67,10 +66,6 @@ La medición final debe usar al menos 10 pares distintos y 30 repeticiones por a
 ## Video
 
 En `docs/enlace_video.md` agrega el enlace al video de máximo 5 minutos y confirma que el docente tenga acceso. El video debe mostrar la aplicación funcionando, explicar el modelo y los algoritmos, ejecutar las pruebas y comentar los resultados reales.
-
-## Uso de IA
-
-Declara el uso de IA en `docs/USO_IA_Y_PROMPTS.md` y agrega los prompts utilizados. La consigna permite consulta y depuración; los algoritmos que entreguen deben ser propios y ambos integrantes deben poder explicarlos.
 
 ## Publicación
 
